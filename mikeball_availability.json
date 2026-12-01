@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-30T02:41:18Z",
+  "scrapedAt": "2026-12-01T09:54:12Z",
   "source": "https://www.mikeball.com/availability-mike-ball-dive-expeditions/",
   "trips": [
     {
@@ -424,7 +424,7 @@
       "dateReturn": "Mon 22 Mar 2027",
       "priceFromAUD": 7409,
       "availability": "Few left",
-      "cabinsLeft": 2,
+      "cabinsLeft": 3,
       "link": "https://www.mikeball.com/availability-mike-ball-dive-expeditions/",
       "cabins": [
         {
@@ -434,7 +434,7 @@
         },
         {
           "type": "Club - per person, share cabin",
-          "available": 1,
+          "available": 2,
           "priceAUD": 8656
         },
         {
